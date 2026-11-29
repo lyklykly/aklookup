@@ -3,7 +3,7 @@
 아홉 권의 학습지/워크북 정답지를 전자사전처럼 즉시 찾아주는 웹 앱입니다.
 서버나 빌드 과정 없이 `index.html` 파일 하나로 동작합니다.
 
-- **정호 리딩** (Daily Reading Comprehension, EMC 3454) — 주차(Week) · 일차(Day)로 조회
+- **리딩 3454** (Daily Reading Comprehension, EMC 3454) — 주차(Week) · 일차(Day)로 조회
 - **Vocabulary Workshop Level A** — 유닛(Unit) · 유형(Category) · 문제 번호로 조회
 - **Vocabulary Workshop Level Green** — 유닛(Unit) · 유형(Category) · 문제 번호로 조회
 - **Nonfiction Reading Practice, Grade 3** (EMC 3314) — 페이지(Page)로 조회 (p9–p165, 보너스 문장 없음)
@@ -44,7 +44,7 @@
 - Nonfiction Reading Practice, Grade 3 (EMC 3314), © Evan-Moor Corp. — 제공된 텍스트 답지 기반
 - Spectrum Math, Grade 2 — 제공된 답지 PDF에서 추출 후 PDF 텍스트와 숫자 단위로 대조 검증
 - Daily Science, Grade 4 (EMC 5014), © Evan-Moor Corp. — 제공된 답지 PDF(스캔본)를 이미지로 읽어 추출
-- 중학영문법 3800제 1학년 (17차 개정판) — 정답만 정리한 마크다운(3800제.md)에서 추출. OCR로 깨진 일부 문항(예: Chapter 11 Practice 13의 한글 부분)은 원본 확인 필요로 표시
+- 중학영문법 3800제 1학년 (17차 개정판) — 정답만 정리한 마크다운(3800제.md)에서 추출
 - 중학 과학 1 — 정답만 정리한 마크다운(과학1.md)에서 추출
 - 중학 사회 1 — 정답만 정리한 마크다운(사회 1.md)에서 추출
 
